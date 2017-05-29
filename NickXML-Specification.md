@@ -6,18 +6,23 @@ Each NickXML document must begin with a `<document>` tag and end with a `</docum
 # Document
 A document specifies the general layout of the PDF.
 * type: **letter** | legal | A3 | A4 | A5 | B4 | B5 | executive
+
 This sets the default page type, which can be overridden through the `<page>` type attribute.
 * orientation: **portrait** | landscape
+
 This sets the default orientation, again, can be overridden through the `<page>` orientation attribute.
 * units: **in** | cm | px
+
 Sets the default units used in the rest of the document.
 * font: 
 
 # Page
 A page corresponds to a page in the PDF.
 * type: **inherit** | letter | legal | A3 | A4 | A5 | B4 | B5 | executive
+
 Inherits from the base Document object.
 * orientation: **inherit** | portrait| landscape
+
 Inherits from the base Document object.
 * margin: (left) (top) (right) (bottom)
 
