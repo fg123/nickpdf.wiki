@@ -5,18 +5,19 @@ Each NickXML document must begin with a `<document>` tag and end with a `</docum
 
 # Document
 A document specifies the general layout of the PDF.
-### type: **letter** | legal| A3 | A4 | A5 | B4 | B5 | executive
+* type: **letter** | legal | A3 | A4 | A5 | B4 | B5 | executive
 This sets the default page type, which can be overridden through the `<page>` type attribute.
-### orientation: **portrait** | landscape
+* orientation: **portrait** | landscape
 This sets the default orientation, again, can be overridden through the `<page>` orientation attribute.
-### units: **in** | cm | px
+* units: **in** | cm | px
 Sets the default units used in the rest of the document.
+* font: 
 
 # Page
 A page corresponds to a page in the PDF.
-### type: **inherit** | letter| legal| A3 | A4 | A5 | B4 | B5 | executive
+* type: **inherit** | letter | legal | A3 | A4 | A5 | B4 | B5 | executive
 Inherits from the base Document object.
-### orientation: **inherit** | portrait| landscape
+* orientation: **inherit** | portrait| landscape
 Inherits from the base Document object.
 * margin: (left) (top) (right) (bottom)
 
@@ -24,9 +25,8 @@ Inherits from the base Document object.
 Every View and ViewGroup listed below has these attributes:
 * height: (number) | **wrap_content** | match_parent
 * width: (number) | **wrap_content** | match_parent
-* padding: (left) (top) (right) (bottom)
-* margin: (left) (top) (right) (bottom)
-
+* padding: (left) (top) (right) (bottom) | (all)
+* margin: (left) (top) (right) (bottom) | (all)
 
 # ViewGroups
 A ViewGroup is an element that allows for child Views. There are two types of ViewGroups: a **FrameLayout**, and a **LinearLayout**. 
@@ -34,6 +34,13 @@ A ViewGroup is an element that allows for child Views. There are two types of Vi
 ## FrameLayout
 A FrameLayout is a Flat ViewGroup that aligns all children relative to the top left corner, one on top of another.
 
+## LinearLayout
+A LinearLayout aligns all the children in the given orientation, side by side, or one above the other. 
+* orientation: **vertical** | horizontal
+
+# View
+## TextView
+A TextView displays text.
 
 
 
