@@ -51,7 +51,7 @@ A TextView displays text.
 * size: **16** | (number)
 * style: **none** | bold | italic | bolditalic
 * text: (string)
-
+* font: [path_to_font_file] | [font_name]
 
 
 
