@@ -45,7 +45,7 @@ A FrameLayout is a Flat ViewGroup that aligns all children relative to the top l
 A LinearLayout aligns all the children in the given orientation, side by side, or one above the other. 
 * orientation: **vertical** | horizontal
 
-# View
+# Views
 ## TextView
 A TextView displays text.
 * size: **16** | (number)
