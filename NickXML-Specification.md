@@ -13,8 +13,10 @@ This sets the default page type, which can be overridden through the `<page>` ty
 This sets the default orientation, again, can be overridden through the `<page>` orientation attribute.
 * units: **in** | cm | px
 
-Sets the default units used in the rest of the document.
-* font: 
+Sets the default units used in the rest of the document. Text is always in pixels.
+* font: [path_to_font_file] | [font_name]
+
+Sets the default font used in the rest of the document.
 
 # Page
 A page corresponds to a page in the PDF.
@@ -46,6 +48,10 @@ A LinearLayout aligns all the children in the given orientation, side by side, o
 # View
 ## TextView
 A TextView displays text.
+* size: **16** | (number)
+* style: **none** | bold | italic | bolditalic
+* text: (string)
+
 
 
 
