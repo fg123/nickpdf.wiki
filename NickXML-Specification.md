@@ -1,16 +1,16 @@
 # Introduction
 NickXML follows the same construction of a PDF as Android does with it's use of Views. The following document lists the elements with their corresponding attributes. The default value for each attribute is bolded. All values are case-insensitive.
 
-Each NickXML document must begin with a `<document>` tag and end with a `</document>` tag. Between the `<document>` tags lie various `<page>` elements, each describing a specific page.
+Each NickXML document must begin with a `<Document>` tag and end with a `</Document>` tag. Between the `<Document>` tags lie various `<Page>` elements, each describing a specific page.
 
 # Document
 A document specifies the general layout of the PDF.
 * type: **letter** | legal | A3 | A4 | A5 | B4 | B5 | executive
 
-This sets the default page type, which can be overridden through the `<page>` type attribute.
+This sets the default page type, which can be overridden through the `<Page>` type attribute.
 * orientation: **portrait** | landscape
 
-This sets the default orientation, again, can be overridden through the `<page>` orientation attribute.
+This sets the default orientation, again, can be overridden through the `<Page>` orientation attribute.
 * units: **in** | cm | px
 
 Sets the default units used in the rest of the document. Text is always in pixels.
